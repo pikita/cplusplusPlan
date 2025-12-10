@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# But not .gitignore itself
+!.gitignore
+
+# Don't ignore mese1 folder and its contents
+!mese1/
+!mese1/**
